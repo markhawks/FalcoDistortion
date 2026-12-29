@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Falco Distortion
+GenericName=Distortion Pedal
+GenericName[it]=Pedale distorsore
+Comment=Analog-modelled distortion for guitar and bass on PipeWire
+Comment[it]=Distorsore a modello analogico per chitarra e basso su PipeWire
+Exec=falcodistortion
+Icon=io.github.markhawks.FalcoDistortion
+Terminal=false
+Categories=AudioVideo;Audio;Music;
+Keywords=Distortion;Fuzz;Guitar;Bass;Pedal;PipeWire;Distorsore;Chitarra;Basso;
+StartupNotify=true

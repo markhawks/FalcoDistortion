@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Original icon for Falco Distortion (AGPL-3.0-or-later): a pedal seen from above. -->
+  <defs>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#3b3e44"/><stop offset="1" stop-color="#121316"/></linearGradient>
+    <radialGradient id="knob" cx="0.4" cy="0.35" r="0.7"><stop stop-color="#5a5d63"/><stop offset="1" stop-color="#0c0d0f"/></radialGradient>
+    <radialGradient id="led" r="0.5"><stop stop-color="#ffd0b0"/><stop offset="0.4" stop-color="#ff3a1e"/><stop offset="1" stop-color="#ff3a1e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="foot" cx="0.4" cy="0.35" r="0.7"><stop stop-color="#f4f4f4"/><stop offset="1" stop-color="#6b6e73"/></radialGradient>
+  </defs>
+  <rect x="18" y="6" width="92" height="116" rx="14" fill="url(#body)" stroke="#060607" stroke-width="3"/>
+  <rect x="22" y="10" width="84" height="108" rx="11" fill="none" stroke="#c8202a" stroke-width="2"/>
+  <g stroke="#e8e2d6" stroke-width="3" stroke-linecap="round">
+    <circle cx="40" cy="32" r="11" fill="url(#knob)" stroke="#000" stroke-width="1.5"/>
+    <circle cx="88" cy="32" r="11" fill="url(#knob)" stroke="#000" stroke-width="1.5"/>
+    <circle cx="64" cy="52" r="11" fill="url(#knob)" stroke="#000" stroke-width="1.5"/>
+    <path d="M40 32l-6-6M88 32l7-5M64 52l1-9"/>
+  </g>
+  <path d="M30 78q8-12 16 0t16 0 16 0 16 0" fill="none" stroke="#ff6a2a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="70" r="9" fill="url(#led)"/>
+  <circle cx="64" cy="100" r="13" fill="url(#foot)" stroke="#2a2b2e" stroke-width="2"/>
+</svg>

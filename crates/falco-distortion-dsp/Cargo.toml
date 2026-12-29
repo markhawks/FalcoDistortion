@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[package]
+name = "falco-distortion-dsp"
+description = "Falco Distortion DSP engine: circuit models, oversampling, EQ, gate (no GTK, no PipeWire)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+falco-pedal.workspace = true

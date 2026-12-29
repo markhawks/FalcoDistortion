@@ -1,0 +1,34 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[workspace]
+resolver = "3"
+members = [
+    "crates/falco-pedal",
+    "crates/falco-distortion-dsp",
+    "crates/falco-pw-fx",
+    "crates/falco-distortion-ui",
+    "crates/falcodistortion",
+]
+default-members = ["crates/falcodistortion"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-or-later"
+publish = false
+
+[workspace.dependencies]
+gtk4 = { version = "0.11.5", features = ["v4_10"] }
+pipewire = "0.10.1"
+falco-pedal = { path = "crates/falco-pedal" }
+falco-distortion-dsp = { path = "crates/falco-distortion-dsp" }
+falco-pw-fx = { path = "crates/falco-pw-fx" }
+falco-distortion-ui = { path = "crates/falco-distortion-ui" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+
+# The DSP is unusable unoptimised (Newton solver at 4x): tests and debug
+# builds still run it at full speed.
+[profile.dev.package.falco-distortion-dsp]
+opt-level = 3
